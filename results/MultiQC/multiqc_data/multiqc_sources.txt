@@ -1,0 +1,9 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	SRR10257575_1	/home/blahh/Bioinformatics-project/results/FastQC/SRR10257575_1_fastqc.zip
+FastQC	all_sections	SRR10257575_2	/home/blahh/Bioinformatics-project/results/FastQC/SRR10257575_2_fastqc.zip
+FastQC	all_sections	SRR10257576_1	/home/blahh/Bioinformatics-project/results/FastQC/SRR10257576_1_fastqc.zip
+FastQC	all_sections	SRR10257576_2	/home/blahh/Bioinformatics-project/results/FastQC/SRR10257576_2_fastqc.zip
+FastQC	all_sections	SRR10257590_1	/home/blahh/Bioinformatics-project/results/FastQC/SRR10257590_1_fastqc.zip
+FastQC	all_sections	SRR10257590_2	/home/blahh/Bioinformatics-project/results/FastQC/SRR10257590_2_fastqc.zip
+FastQC	all_sections	SRR10257591_1	/home/blahh/Bioinformatics-project/results/FastQC/SRR10257591_1_fastqc.zip
+FastQC	all_sections	SRR10257591_2	/home/blahh/Bioinformatics-project/results/FastQC/SRR10257591_2_fastqc.zip
